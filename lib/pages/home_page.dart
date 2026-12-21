@@ -9,7 +9,7 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.blue,
+        // backgroundColor: Colors.blue,
         title: Text("Catalog App"),
       ),
       body:
@@ -21,6 +21,7 @@ class HomePage extends StatelessWidget {
             ),
           ),
           drawer: Drawer(),
+          
     );
   }
 }
