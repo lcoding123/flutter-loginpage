@@ -16,9 +16,7 @@ class HomePage extends StatelessWidget {
           Center
           // ignore: avoid_unnecessary_containers
           (
-            child: Container(
-              child: Text("Welcome To $days Days OF Flutter by $name"),
-            ),
+            child: Text("Welcome To $days Days OF Flutter by $name"),
           ),
           drawer: Drawer(),
           
