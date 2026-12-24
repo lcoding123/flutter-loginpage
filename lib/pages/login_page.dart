@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_project1/utils/routes.dart';
 
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
@@ -14,7 +15,7 @@ class LoginPage extends StatelessWidget {
         ),
         SizedBox(height: 20,),
         Text("Welcome", style: TextStyle(
-          fontSize: 24,
+          fontSize: 29,
           fontWeight: .bold,
         ),
         ),
@@ -24,7 +25,7 @@ class LoginPage extends StatelessWidget {
           child: Column(children: [
               TextFormField(
             decoration: InputDecoration(
-              hintText: "Enter user name",
+              hintText: "Enter username",
               labelText: "Username",
             ),
           ),
@@ -35,15 +36,19 @@ class LoginPage extends StatelessWidget {
               labelText: "Passwprd",
             ),
           ),
-          SizedBox(height: 20,),
+          SizedBox(height: 40,),
           ElevatedButton(onPressed: () {
-            // ignore: avoid_print
-            print("hamza");
+            Navigator.pushNamed(context, MyRoutes.homeRoute);
+           
           },
-          child: Text("Login"),
+          // ignore: sort_child_properties_last
+          child: Text("Login"),style: TextButton.styleFrom(
+            minimumSize: Size(120, 40)
+          ),
           )
           
-          ],),
+          ],
+          ),
         )
       
       ],
